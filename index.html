@@ -104,6 +104,40 @@
   }
   .readmore { font-family: var(--mono); font-size: 13.5px; letter-spacing: .06em; color: var(--magenta); white-space: nowrap; }
 
+  /* ===== 博主推荐 ===== */
+  .picks-note { color: var(--muted); font-size: 14px; margin: -6px 0 20px; max-width: 720px; }
+  .pick-list { display: flex; flex-direction: column; gap: 20px; }
+  .pick-card {
+    display: block; text-decoration: none; color: inherit;
+    background: var(--panel); border: 1px solid var(--magenta); border-left: 3px solid var(--magenta);
+    border-radius: 8px; padding: 24px 26px 20px; position: relative;
+    box-shadow: 0 0 18px rgba(244,113,182,.25), 0 0 44px rgba(244,113,182,.09), inset 0 0 16px rgba(244,113,182,.05);
+    transition: box-shadow .18s ease, transform .18s ease;
+  }
+  .pick-card:hover {
+    box-shadow: 0 0 28px rgba(244,113,182,.42), 0 0 60px rgba(168,85,247,.15), inset 0 0 16px rgba(244,113,182,.07);
+    transform: translateY(-2px); text-decoration: none;
+  }
+  .pick-card .meta {
+    display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center;
+    font-family: var(--mono); font-size: 12.5px; letter-spacing: .08em; color: var(--muted); margin-bottom: 10px;
+  }
+  .pick-card .meta .issue { color: var(--cyan); }
+  .pick-badge {
+    font-family: var(--mono); font-size: 12px; letter-spacing: .1em; color: #fff; font-weight: 600;
+    background: linear-gradient(90deg, var(--magenta), var(--violet));
+    border-radius: 999px; padding: 2px 12px; box-shadow: 0 0 12px rgba(244,113,182,.55);
+  }
+  .pick-card h3 { font-size: 22px; line-height: 1.4; margin: 0 0 10px; color: #f2f8ff; }
+  .pick-card:hover h3 { color: #fbcfe8; }
+  .pick-card .excerpt { margin: 0 0 12px; color: #b9cfe2; font-size: 15px; }
+  .pick-card .why {
+    margin: 0 0 16px; padding: 10px 14px; font-size: 14.5px; color: #f9d7ea;
+    border-left: 3px solid var(--magenta); background: rgba(244,113,182,.06); border-radius: 0 6px 6px 0;
+  }
+  .pick-card .why b { color: var(--magenta); font-weight: 600; }
+  .pick-card .foot { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; }
+
   footer {
     margin-top: 64px; padding-top: 18px; border-top: 1px solid var(--line);
     color: var(--muted); font-size: 13.5px; text-align: center;
@@ -128,6 +162,62 @@
     </div>
     <hr class="rule">
   </header>
+
+  <!-- ===== 博主推荐（每日更新时在本区增删 <article> 内的 .pick-card，并同步对应项目帖的徽章） ===== -->
+  <section>
+    <div class="list-head">
+      <h2>博主推荐</h2>
+      <span class="en">Editor's Picks</span>
+    </div>
+    <p class="picks-note">入选口径：按 stars 量级与编辑判断选出，每日更新时复核增删。Cue 的社区生态尚小，本区宁缺毋滥——宁可只有两张卡，也不凑数。</p>
+    <div class="pick-list">
+
+      <article>
+        <a class="pick-card" href="/posts/suparagent.html">
+          <div class="meta">
+            <span class="pick-badge">★ 博主推荐</span>
+            <span class="issue">NO.005</span>
+            <span>2026-12-01</span>
+            <span>项目帖 · 开源平替</span>
+          </div>
+          <h3>Anil-matcha/suparagent：同时对标 Muse 与 Cue 的开源平替</h3>
+          <p class="excerpt">7233 星的自托管「个人智能体同事」：具名智能体、隔离电脑、行动前批准。它对标的是整个品类——Grok Bot、Dots、Muse、Instinct 与 Manus Cue 被它一并点名，topic 里直接打了 manus-cue 标签。</p>
+          <p class="why"><b>推荐语：</b>7233 星是这片生态里唯一的量级担当——想看清「个人智能体」这个品类会长成什么样，先看这个开源平替怎么做的。</p>
+          <div class="foot">
+            <span class="tags">
+              <span class="tag">开源平替</span>
+              <span class="tag">Python</span>
+              <span class="tag">Stars 7233</span>
+            </span>
+            <span class="readmore">阅读全文 →</span>
+          </div>
+        </a>
+      </article>
+
+      <article>
+        <a class="pick-card" href="/posts/davidchim-cue-skills.html">
+          <div class="meta">
+            <span class="pick-badge">★ 博主推荐</span>
+            <span class="issue">NO.002</span>
+            <span>2026-12-01</span>
+            <span>项目帖 · 社区技能包</span>
+          </div>
+          <h3>davidchim/cue-skills：79 个可导入技能</h3>
+          <p class="excerpt">目前体量最大的 Cue 专用技能仓库：79 个可导入的 Agent Skills，每个文件夹一份 SKILL.md。一个闭源邀请制产品，社区能为它做的第一件事，就是给它「供货」技能。</p>
+          <p class="why"><b>推荐语：</b>79 个技能、每个一份 SKILL.md，是社区里最成体系的 Cue 技能包——生态还小的时候，成体系的供货比星数更说明问题。</p>
+          <div class="foot">
+            <span class="tags">
+              <span class="tag">技能包</span>
+              <span class="tag">Python</span>
+              <span class="tag">Stars 0</span>
+            </span>
+            <span class="readmore">阅读全文 →</span>
+          </div>
+        </a>
+      </article>
+
+    </div>
+  </section>
 
   <!-- ===== 帖子列表（最新在最上方） ===== -->
   <section>
