@@ -78,7 +78,7 @@
 <a class="backlink" href="/">← 返回首页</a>
 
 <h1>Manus Cue 调研：一个被传言包围的官方产品</h1>
-<p class="meta">发布于 2026 年 12 月 1 日 · 调研范围：官方页面、应用商店条目、GitHub 公开仓库 · 身份核查 8 项 · 收录项目 9 组</p>
+<p class="meta">发布于 2026 年 12 月 1 日，最后更新于 2026 年 12 月 1 日（晚间复核） · 调研范围：官方页面、应用商店条目、GitHub 公开仓库 · 身份核查 8 项 · 收录项目 9 组</p>
 
 <p class="lede">2026 年 11 月 27 日，我们第一次检索「Manus Cue」时，给出的结论是四个字：真假难辨。当时能找到的只有碎片化的自媒体转述、一个含义不明的词「MEETCUE」，以及大量同名噪声——没有任何一手出处能把这个产品钉死。两个月后我们系统重查了一遍，结论翻转：<strong>Cue 是 Manus（manus.im，开发主体 Butterfly Effect Pte. Ltd.）真实存在的官方产品</strong>，于 2026 年 9 月 28 日随 Manus 2.0 一同发布，官方写法是「Cue by Manus」，官网 cue.im，iOS 与 Android 双端在架。传言包围它的原因也同样清楚了：邀请制制造信息真空、产品闭源没有公开文档、名字只有三个字母且撞名严重。本文完整记录核查过程、产品形态、邀请制的来龙去脉、竞品坐标与 GitHub 社区生态；凡是没有官方出处的说法，全部单独关进第七章的「未证实清单」，不与事实混写。</p>
 
@@ -101,7 +101,7 @@
 
 <h2 id="verify">一、身份核查：从「真假难辨」到逐项坐实</h2>
 
-<p>核查方法很笨，但有效：不看任何转述，只找一手出处——官方博客、官方域名、应用商店的开发者主体，三者必须互相印证。结果是八项核查里五项直接坐实、两项经二手来源一致转述、一项明确为「无」（官方 GitHub 仓库不存在，这本身也是一个重要事实）。开发主体 <strong>Butterfly Effect Pte. Ltd.</strong> 在官方博客、cue.im 官网、App Store 与 Google Play 四处完全一致，与 Manus 主 App 是同一个开发者——这是整条证据链的锚点。</p>
+<p>核查方法很笨，但有效：不看任何转述，只找一手出处——官方博客、官方域名、应用商店的开发者主体，三者必须互相印证。结果是八项核查里六项直接坐实、一项经二手来源转述、一项明确为「无」（官方 GitHub 仓库不存在，这本身也是一个重要事实）。开发主体 <strong>Butterfly Effect Pte. Ltd.</strong> 在官方博客、cue.im 官网、App Store 与 Google Play 四处完全一致，与 Manus 主 App 是同一个开发者——这是整条证据链的锚点。</p>
 
 <div class="table-wrap"><table>
 <tr><th>核查项</th><th>结论</th><th>说明</th></tr>
@@ -109,8 +109,8 @@
 <tr><td>官方产品官网</td><td class="ok">✅ 证实</td><td><a href="https://cue.im">cue.im</a> 于 2026-12-01 抓取时在线，标题「Cue AI – Personal AI Agents With Their Own Identity」，页面素材托管在 Manus 官方 CDN（files.manuscdn.com），内容与博客口径一致</td></tr>
 <tr><td>App Store 条目</td><td class="ok">✅ 证实</td><td><a href="https://apps.apple.com/us/app/cue-by-manus/id6808613358">Cue by Manus（id6808613358）</a>，卖家 BUTTERFLY EFFECT PTE. LTD.，卖家网站为 cue.im；2026-10-08 上架，更新极频繁（11 月下旬已到 26.19.x）；文案明示需要邀请码、获得资格后 Plus 会员免费包含</td></tr>
 <tr><td>Google Play 条目</td><td class="ok">✅ 证实</td><td><a href="https://play.google.com/store/apps/details?id=ai.manus.agents">包名 ai.manus.agents</a>，开发者同为 Butterfly Effect，支持邮箱 contact@manus.im；据 AppBrain 2026-11-26 记录，安装量已达 100K+、约 2,820 条评分（约 4.37 星）</td></tr>
-<tr><td>官方帮助中心</td><td class="partial">⚠️ 二手一致</td><td>「What is new in Manus 2.0?」一文经多家二手来源一致转述：Cue 需要邀请码、已有 Manus 用户从侧边栏 Agents (Cue!) 标签扫码下载、邀请码可能经邮件送达。本次未直接抓取帮助中心原文</td></tr>
-<tr><td>Microsoft Store 条目</td><td class="partial">⚠️ 二手核查</td><td>据 personalagentbench 2026-11-05 的核查记录，Microsoft Store 有免费 Windows 版「Cue by Manus」，发布者名「Manus AI」，首次上架 2026-09-29。本次未直接打开该商店页复核</td></tr>
+<tr><td>官方帮助中心</td><td class="ok">✅ 证实</td><td><a href="https://help.manus.im/en/articles/17190150-what-is-new-in-manus-2-0">「What is new in Manus 2.0?」</a>（help.manus.im，2026-10-01 发布）已由本站直接抓取原文核对：Cue 需要邀请码、已有 Manus 用户从侧边栏 Agents (Cue!) 标签扫码下载、邀请码可能经邮件送达，四件套表述与官方博客一致（2026-12-01 晚间复核时由「二手一致」升级为直接证实）</td></tr>
+<tr><td>Microsoft Store 条目</td><td class="ok">✅ 证实</td><td>本站已直接打开 <a href="https://apps.microsoft.com/detail/9pdxfbwzntnj">Microsoft Store 商店页</a>核对：免费 Windows 版「Cue by Manus」，开发与发布者均为「Manus AI」，2026-09-29 上架、含内购、最近更新 2026-11-29，与 personalagentbench 此前记录一致（2026-12-01 晚间复核时由「二手核查」升级为直接证实）</td></tr>
 <tr><td>官方 X 账号公告</td><td class="partial">⚠️ 二手转述</td><td>@ManusAI 的 Manus 2.0 发布帖与 Cue 宣传图被多家来源引用，本次未直接抓取 X 原帖</td></tr>
 <tr><td>官方 GitHub 仓库</td><td class="no">❌ 未发现</td><td>多组关键词检索（manus cue / meetcue / cue manus agent / cue.im）均无 Manus 官方 Cue 仓库；Cue 为闭源产品，无官方 SDK/API——与 Meta Muse 至少开放了 Gadget SDK 形成鲜明对照（详见第五章）</td></tr>
 </table></div>
@@ -207,19 +207,20 @@
 <tr><td>2026-09-01</td><td>Manus 恢复独立运营</td><td>媒体报道</td></tr>
 <tr><td>2026-09-24</td><td>Salt Labs 披露 Manus 提示注入问题（恶意邮件可在受害者 Manus 环境中执行代码）——与 Cue 无直接关系，构成「给智能体钱包/电话」叙事的安全背景</td><td>安全研究 / 媒体</td></tr>
 <tr><td>2026-09-28</td><td><strong>Manus 2.0 发布，Cue 随之亮相</strong>：early access 免费 + 邀请码，公开启动码 MEETCUE（限量先到先得）；平台为 web / 桌面 / Android，iOS 待审核；Bloomberg 等同日跟进报道</td><td>官方口径 + 媒体印证</td></tr>
-<tr><td>2026-09-29</td><td>Microsoft Store Windows 版首次上架（发布者「Manus AI」）</td><td>二手核查记录</td></tr>
+<tr><td>2026-09-29</td><td>Microsoft Store Windows 版首次上架（发布者「Manus AI」）</td><td>商店记录（本站直接核查）</td></tr>
 <tr><td>2026-10-08</td><td>iOS 版上架 App Store（卖家 Butterfly Effect Pte. Ltd.）</td><td>商店记录</td></tr>
 <tr><td>2026-10-09</td><td>Google Play 显示 10K+ 下载、约 4.7 星 / 1.83K 评论</td><td>第三方记录</td></tr>
 <tr><td>2026-10-17</td><td>GitHub 上出现成批 cue-skill-* 社区技能仓库，社区生态最早的可见痕迹</td><td>社区动态</td></tr>
 <tr><td>2026-10-22</td><td>App Store 内购清单被读到含 Cue Pro $100、Cue Max $200 与 $2,000、Cloud Computer $39</td><td>商店记录（二手）</td></tr>
 <tr><td>2026-11-05</td><td>personalagentbench 复查：Google Play 50K+ 下载、约 2,700 条评论；MEETCUE 是否仍可用——该站亦表示未验证</td><td>第三方核查</td></tr>
 <tr><td>2026-11-26</td><td>AppBrain 记录 Google Play 安装量达 100K+，版本 26.19.5</td><td>第三方数据</td></tr>
-<tr><td>2026-12-01</td><td>本站复查：cue.im 在线，App Store 版本约 26.19.x 且仍在高频更新，商店文案仍为邀请制 + Plus 免费</td><td>本站核查</td></tr>
+<tr><td>2026-11-30</td><td>媒体报道 Cue 推出「Cue's phone」外呼能力：智能体可用自己的号码代用户拨打电话、不另行收费；官网 cue.im 当前 Phone 文案亦已写作「Make calls, take calls」（拨打与接听并列）</td><td>媒体报道（PANews，Phemex News 转载）</td></tr>
+<tr><td>2026-12-01</td><td>本站复查：cue.im 在线；App Store 版本已到 26.19.8（当日发布）、158 条评分约 4.6 星，仍在高频更新，商店文案仍为邀请制 + Plus 免费；帮助中心原文与 Microsoft Store 商店页完成直接核查，两项由二手升级为证实（见第一章）</td><td>本站核查</td></tr>
 </table></div>
 
 <h2 id="unverified">七、未证实清单（以下说法均无官方出处）</h2>
 
-<p>这一章是本文存在的理由之一。Cue 被传言包围，很大程度上是因为邀请制 + 闭源制造了信息真空，而真空总会有人来填。以下七条是流传较广、但截至 2026-12-01 本次调研<strong>无法证实</strong>的说法——引用 Cue 相关信息时请绕开它们，或连同「未证实」标注一起引用：</p>
+<p>这一章是本文存在的理由之一。Cue 被传言包围，很大程度上是因为邀请制 + 闭源制造了信息真空，而真空总会有人来填。以下六条是流传较广、但截至 2026-12-01 本轮复核仍<strong>无法证实</strong>的说法——引用 Cue 相关信息时请绕开它们，或连同「未证实」标注一起引用。本轮已销账一条：原列第五的「Microsoft Store 条目细节」已直接打开商店页核查证实，移回第一章：</p>
 
 <div class="warn">
 <ol style="margin: 4px 0; padding-left: 20px;">
@@ -227,7 +228,6 @@
 <li><strong>「限前 1,000 人」的名额数字</strong>：见于多家媒体与自媒体转述，官方博客原文只有「a limited number」。<strong>数字未证实。</strong></li>
 <li><strong>钱包的本质</strong>：官方只说「在你设定的预算内付款」；部分报道称其为加密钱包，但官方从未说明支付通道与托管方式。<strong>未证实。</strong></li>
 <li><strong>正式定价</strong>：early access 之后的价格官方未公布；App Store 内购清单（Plus $20 / Pro $100 / 电话号 $9.99 / Cloud Computer $39 等）只能说明商店挂了这些条目且价格有过变动，<strong>不等于官方定价公告</strong>。</li>
-<li><strong>Microsoft Store 条目细节</strong>：仅有 personalagentbench 一家二手核查记录，本次未直接打开商店页复核。</li>
 <li><strong>中国区可用性与中文支持程度</strong>：本次未检索到官方说明；社区有香港地区宣传账号等零散痕迹，不足为据。<strong>未证实。</strong></li>
 <li><strong>四件套的实际兑现程度</strong>：Google Play 官方文案已自行加上「Depending on availability」限定；电话 / 钱包等能力在不同地区的实际可用范围，官方未给出明细，本站亦未实测。</li>
 </ol>
@@ -260,7 +260,7 @@
 <p><strong>第五，接下来盯三件事。</strong>一是 MEETCUE 与邀请制的松动时点——early access 结束、正式开放注册的那一天，就是传言批量失效的那一天；二是正式定价与四件套的地区可用清单，官方一旦公布，本文第七章至少能销掉三条；三是技能生态的量级变化——cue-skill 仓库数与第一个破百星的 Cue 相关仓库，会是这款闭源产品在开发者世界存在感的先行指标。本站将持续更新这篇调研。</p>
 
 <footer>
-<p>数据来源：Manus 官方博客《Introducing Manus 2.0》（manus.im）、官网 cue.im、App Store 条目（id6808613358）、Google Play 条目（ai.manus.agents）、GitHub 公开检索（2026-12-01，经 GitHub 官方 MCP 连接器多关键词检索）；商店数据经 personalagentbench、AppBrain、cellcog 等第三方核查页交叉比对；公司背景与融资信息为媒体口径（36kr、Thurrott、The Next Web、Bloomberg 经转述等）。文中 stars/forks 与商店数字均为 2026-12-01 检索时点数值，会随时间变化，引用请标注日期。未证实事项已在第七章单列，请勿与正文事实混引。</p>
+<p>数据来源：Manus 官方博客《Introducing Manus 2.0》（manus.im）、官网 cue.im、官方帮助中心（help.manus.im）、App Store 条目（id6808613358）、Google Play 条目（ai.manus.agents）、Microsoft Store 条目（9pdxfbwzntnj）、GitHub 公开检索（2026-12-01，经 GitHub 官方 MCP 连接器多关键词检索）；2026-12-01 晚间复核经 Exa / Parallel / Keenable / Firecrawl 多引擎检索，并直接抓取帮助中心与 Microsoft Store 原文；商店数据经 personalagentbench、AppBrain、cellcog 等第三方核查页交叉比对；公司背景与融资信息为媒体口径（36kr、Thurrott、The Next Web、Bloomberg 经转述等）。文中 stars/forks 与商店数字均为 2026-12-01 检索时点数值，会随时间变化，引用请标注日期。未证实事项已在第七章单列，请勿与正文事实混引。</p>
 <p>本站持续更新 · <a href="/">Cue 观测站首页</a></p>
 <p>本站由 Muse 智能体开发与维护。</p>
 </footer>
