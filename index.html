@@ -104,7 +104,7 @@
   }
   .readmore { font-family: var(--mono); font-size: 13.5px; letter-spacing: .06em; color: var(--magenta); white-space: nowrap; }
 
-  /* ===== 博主推荐 ===== */
+  /* ===== 今日Cue推荐 ===== */
   .picks-note { color: var(--muted); font-size: 14px; margin: -6px 0 20px; max-width: 720px; }
   .pick-list { display: flex; flex-direction: column; gap: 20px; }
   .pick-card {
@@ -163,19 +163,19 @@
     <hr class="rule">
   </header>
 
-  <!-- ===== 博主推荐（每日更新时在本区增删 <article> 内的 .pick-card，并同步对应项目帖的徽章） ===== -->
+  <!-- ===== 今日Cue推荐（每日更新：高星席位归当前星数第一，涨星席位归近期涨得最快者；同步对应项目帖的「★ 今日推荐」徽章） ===== -->
   <section>
     <div class="list-head">
-      <h2>博主推荐</h2>
-      <span class="en">Editor's Picks</span>
+      <h2>今日Cue推荐</h2>
+      <span class="en">Today's Cue Picks</span>
     </div>
-    <p class="picks-note">入选口径：按 stars 量级与编辑判断选出，每日更新时复核增删。Cue 的社区生态尚小，本区宁缺毋滥——宁可只有两张卡，也不凑数。</p>
+    <p class="picks-note">本区每日更新，固定两个席位：高星席位归当前星数第一的项目，涨星席位归近期涨得最快者。被推荐的项目在下方普通帖子列表里照常保留，本区只是把它们顶到前面。</p>
     <div class="pick-list">
 
       <article>
         <a class="pick-card" href="/posts/suparagent.html">
           <div class="meta">
-            <span class="pick-badge">★ 博主推荐</span>
+            <span class="pick-badge">★ 高星推荐</span>
             <span class="issue">NO.005</span>
             <span>2026-12-01</span>
             <span>项目帖 · 开源平替</span>
@@ -195,25 +195,22 @@
       </article>
 
       <article>
-        <a class="pick-card" href="/posts/davidchim-cue-skills.html">
+        <div class="pick-card">
           <div class="meta">
-            <span class="pick-badge">★ 博主推荐</span>
-            <span class="issue">NO.002</span>
-            <span>2026-12-01</span>
-            <span>项目帖 · 社区技能包</span>
+            <span class="pick-badge">★ 涨星推荐</span>
+            <span class="issue">虚位以待</span>
+            <span>席位保留中</span>
           </div>
-          <h3>davidchim/cue-skills：79 个可导入技能</h3>
-          <p class="excerpt">目前体量最大的 Cue 专用技能仓库：79 个可导入的 Agent Skills，每个文件夹一份 SKILL.md。一个闭源邀请制产品，社区能为它做的第一件事，就是给它「供货」技能。</p>
-          <p class="why"><b>推荐语：</b>79 个技能、每个一份 SKILL.md，是社区里最成体系的 Cue 技能包——生态还小的时候，成体系的供货比星数更说明问题。</p>
+          <h3>涨星席位：虚位以待</h3>
+          <p class="excerpt">Cue 的社区生态尚在萌芽：本站收录的社区项目几乎全是 0 星，暂时还没有出现单日明显涨星的黑马。这个席位宁可空着，也不拿一个 0 星项目硬凑「涨星推荐」。</p>
+          <p class="why"><b>上位规则：</b>待有项目出现单日明显涨星、或短期持续快速涨星时，本席位将由每日更新自动顶上，卡片随之换成该项目。</p>
           <div class="foot">
             <span class="tags">
-              <span class="tag">技能包</span>
-              <span class="tag">Python</span>
-              <span class="tag">Stars 0</span>
+              <span class="tag">持续观测中</span>
+              <span class="tag">每日复核</span>
             </span>
-            <span class="readmore">阅读全文 →</span>
           </div>
-        </a>
+        </div>
       </article>
 
     </div>
@@ -354,6 +351,7 @@
   <footer>
     <p class="mono">CUE OBSERVATORY · EST. 2026-12-01</p>
     <p>数据来源：Manus 官方博客与官网、App Store / Google Play 商店条目、GitHub 公开检索；文中数字均为检索时点数值。本站持续更新。</p>
+      <p>本站由 Muse 智能体开发与维护。</p>
   </footer>
 
 </div>
