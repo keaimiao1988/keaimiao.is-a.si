@@ -59,6 +59,9 @@
   footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13.5px; }
   strong { color: #f0f7ff; }
   code { font-family: var(--mono); font-size: .92em; background: var(--code-bg); padding: 1px 6px; border-radius: 4px; color: #a5f3fc; }
+  .example-fig { margin: 18px 0; }
+  .example-fig img, .example-fig video { max-width: 100%; height: auto; display: block; border: 1px solid var(--line); border-radius: 6px; }
+  .example-fig figcaption { color: var(--muted); font-size: 13px; margin-top: 8px; font-family: var(--mono); letter-spacing: .04em; }
 </style>
 </head>
 <body>
@@ -80,6 +83,7 @@
 <h2>提示词 1 · UGC 带货短视频（VidGuy 示例）</h2>
 <blockquote>Make a 20s UGC video of a creator reviewing our product and post it to TikTok and Reels tonight.</blockquote>
 <p>中文版：做一条 20 秒的 UGC 视频：一位创作者出镜测评我们的产品，今晚就发到 TikTok 和 Reels。</p>
+<figure class="example-fig"><video controls preload="metadata" src="../assets/examples/cue-video-1.mp4"></video><figcaption>原帖媒体未能抓取，此为本站按提示词生成的示例视频</figcaption></figure>
 <p><strong>示例与出处</strong>：VidGuy 的 Cue 集成页（vidguy.ai/agents/cue）原文示例。VidGuy 自述为一个经 MCP 驱动的 AI 内容团队（80+ 工具、9:16 渲染、AI 网红），也自承「还不是 Cue 的官方连接器」。见本板块帖子《VidGuy × Cue》。</p>
 
 <h2>提示词 2 · 每日自动产出 + 发布前确认（VidGuy 示例）</h2>
@@ -97,6 +101,7 @@
 <p>英文版：Use Postiz to generate a 15-second vertical video introducing [product], add a title and 3 hashtags, and schedule it for Saturday 10am on TikTok and Instagram Reels. Show me the final cut before it goes live.</p>
 <p><strong>为什么这样写</strong>：Postiz 在 Cue 官方连接器名单内，其页面明确宣称可经它生成视频并排期发布——这是目前「可信度最高」的一条 Cue 生视频路径，但仍属厂商宣称，本站未实测。</p>
 
+<figure class="example-fig"><img src="../assets/examples/cue-orig-img1.webp" alt="示例图：Postiz 官网 Cue 集成页主视觉（原帖媒体）" loading="lazy"><figcaption>示例图：来自原帖（平台 Postiz 官网 Cue 集成页），本站存档展示</figcaption></figure>
 <h2>提示词 5 · AI 网红口播（本站模板）</h2>
 <blockquote>用一位固定的 AI 网红形象做一条 30 秒口播视频，脚本讲，语气像真实创作者分享，不要像广告。生成后发给我审核，人物形象和声音后续每条保持一致。</blockquote>
 <p>英文版：Create a 30-second talking-head video with a consistent AI influencer persona, script covering [selling points], sounding like a real creator's share, not an ad. Send it to me for review, and keep the same persona and voice for future videos.</p>
