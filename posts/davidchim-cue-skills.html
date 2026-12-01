@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>davidchim/cue-skills：79 个可导入技能 · Cue 观测站</title>
+<meta name="description" content="社区为 Manus Cue 制作的技能包：79 个可导入的 Agent Skills，每个文件夹一份 SKILL.md。Cue 生态里体量最大的单个技能仓库。">
+<style>
+  :root {
+    --bg: #05070f; --panel: #0a0f1e; --fg: #d9e6f2; --muted: #8fa6bd;
+    --line: #1d2c47; --cyan: #22d3ee; --cyan-dim: #0e7490; --magenta: #f471b5;
+    --code-bg: #0a1226; --th-bg: #0c1730; --warn-bg: #22102b; --warn-line: #a855f7;
+    --mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+    background-color: var(--bg);
+    background-image:
+      radial-gradient(ellipse 90% 45% at 50% -8%, rgba(34,211,238,.14), transparent 70%),
+      radial-gradient(ellipse 55% 35% at 88% 108%, rgba(244,113,182,.08), transparent 70%),
+      linear-gradient(rgba(56,130,246,.055) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(56,130,246,.055) 1px, transparent 1px);
+    background-size: auto, auto, 38px 38px, 38px 38px;
+    background-attachment: fixed;
+    color: var(--fg); max-width: 880px; margin: 0 auto; padding: 34px 20px 80px;
+    line-height: 1.78; font-size: 16px;
+  }
+  .backlink {
+    display: inline-block; font-family: var(--mono); font-size: 13.5px; letter-spacing: .06em;
+    color: var(--cyan); border: 1px solid var(--cyan-dim); border-radius: 4px;
+    padding: 7px 14px; margin-bottom: 30px; background: rgba(34,211,238,.06);
+    box-shadow: 0 0 12px rgba(34,211,238,.18), inset 0 0 8px rgba(34,211,238,.05);
+  }
+  .backlink:hover { color: #a5f3fc; border-color: var(--cyan); text-decoration: none; box-shadow: 0 0 18px rgba(34,211,238,.35); }
+  h1 { font-size: 27px; line-height: 1.35; margin: 0 0 10px; color: #f2f8ff; text-shadow: 0 0 22px rgba(34,211,238,.35); font-family: var(--mono); word-break: break-all; }
+  h2 {
+    font-size: 21px; margin: 44px 0 12px; padding-bottom: 8px; color: #eaf6ff;
+    border-bottom: 1px solid var(--cyan-dim);
+    box-shadow: 0 1px 0 rgba(34,211,238,.25), 0 10px 18px -14px rgba(34,211,238,.45);
+  }
+  p { margin: 10px 0; }
+  a { color: var(--cyan); text-decoration: none; }
+  a:hover { color: var(--magenta); text-decoration: underline; }
+  .meta { color: var(--muted); font-size: 13.5px; font-family: var(--mono); letter-spacing: .03em; margin-bottom: 22px; }
+  .stats {
+    display: flex; flex-wrap: wrap; gap: 10px; margin: 20px 0 6px;
+  }
+  .stat {
+    font-family: var(--mono); font-size: 13px; letter-spacing: .04em; color: var(--muted);
+    border: 1px solid var(--line); border-radius: 6px; padding: 8px 14px; background: rgba(10,15,30,.72);
+  }
+  .stat b { color: var(--cyan); font-size: 16px; margin-right: 6px; }
+  .githublink {
+    display: inline-block; font-family: var(--mono); font-size: 14px; letter-spacing: .04em;
+    color: #0b1220; background: var(--cyan); border-radius: 4px; padding: 9px 18px; margin: 14px 0 4px;
+    box-shadow: 0 0 18px rgba(34,211,238,.35); font-weight: 700;
+  }
+  .githublink:hover { background: #a5f3fc; color: #0b1220; text-decoration: none; }
+  .note { background: var(--code-bg); border: 1px solid var(--line); border-radius: 6px; padding: 12px 16px; font-size: 14.5px; }
+  footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13.5px; }
+  strong { color: #f0f7ff; }
+  code { font-family: var(--mono); font-size: .92em; background: var(--code-bg); padding: 1px 6px; border-radius: 4px; color: #a5f3fc; }
+</style>
+</head>
+<body>
+
+<a class="backlink" href="/">← 返回首页</a>
+
+<h1>davidchim/cue-skills</h1>
+<p class="meta">项目帖 NO.002 · 发布于 2026 年 12 月 1 日 · 分类：社区技能包（Cue 专用）</p>
+
+<div class="stats">
+  <span class="stat">STARS <b>0</b></span>
+  <span class="stat">FORKS <b>0</b></span>
+  <span class="stat">语言 <b>Python</b></span>
+  <span class="stat">最近更新 <b>2026-11-30</b></span>
+  <span class="stat">技能数 <b>79</b></span>
+</div>
+
+<a class="githublink" href="https://github.com/davidchim/cue-skills">在 GitHub 打开 → github.com/davidchim/cue-skills</a>
+
+<h2>简介</h2>
+
+<p>这是目前 GitHub 上体量最大的 Cue 专用技能仓库：<strong>79 个供 Manus Cue 导入的 Agent Skills</strong>，每个技能是一个独立文件夹，内含一份 <code>SKILL.md</code>——与 Cue 的技能导入格式直接对应，下载后按文件夹导入即可给自己的智能体装上新能力。仓库最近更新停在 2026-11-30，说明作者仍在维护。</p>
+
+<h2>与 Cue 的关系</h2>
+
+<p><strong>社区技能包，Cue 专用，非官方。</strong>它存在的意义不在星数（0 星），而在于它证明了 Cue 的技能导入机制已经被社区实际使用：一个闭源、邀请制、没有公开 API 的产品，社区能为它做的第一件事，就是给它「供货」技能。这个仓库连同 krezna06 的技能包、cristiankweber 的系列小仓，构成了 Cue 迄今全部的开发者侧生态。</p>
+
+<p class="note">本站观察：Cue 生态的星数普遍为零，这是产品阶段（early access + 邀请制）决定的，不代表质量。技能包数量与更新频率，比星数更能反映这个生态的真实活跃度——本站后续更新会持续追踪这几个仓库的技能数变化。</p>
+
+<footer>
+<p>数据来源：GitHub 公开检索（2026-12-01），stars/forks 为检索时点数值。总览见 <a href="/posts/manus-cue-2026-12-01.html">《Manus Cue 调研：一个被传言包围的官方产品》</a> · <a href="/">Cue 观测站首页</a></p>
+</footer>
+
+</body>
+</html>
